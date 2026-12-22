@@ -6,23 +6,23 @@ class Runcrate < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/runcrateai/runcrate-cli/releases/download/v0.13.0/runcrate-darwin-arm64"
-      sha256 "88f53c2169d0401882b10394e6ad219489617dce199ad87e1ca0f141339406cd"
+      url "https://github.com/runcrateai/runcrate-cli/releases/download/v0.14.0/runcrate-darwin-arm64"
+      sha256 "4f92ccf233f42ea0ddc26f346db586bd6f0b76503cd62d8ec7b20fed5873f8c4"
     end
     on_intel do
-      url "https://github.com/runcrateai/runcrate-cli/releases/download/v0.13.0/runcrate-darwin-amd64"
-      sha256 "9ca656642a6afd37e610079ceff5c97f3b5ccb3426a438e194737f6b345e5030"
+      url "https://github.com/runcrateai/runcrate-cli/releases/download/v0.14.0/runcrate-darwin-amd64"
+      sha256 "dc74835e7adb51f174dbf5307f3174216bd3b7c8618de59f03fa0f280c7a9966"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/runcrateai/runcrate-cli/releases/download/v0.13.0/runcrate-linux-arm64"
-      sha256 "4629bf2b21cae74dcb8cefdf451eaedde88261be41619e1b7828b69807db4f6b"
+      url "https://github.com/runcrateai/runcrate-cli/releases/download/v0.14.0/runcrate-linux-arm64"
+      sha256 "92ff2de2bd27a771bd397117dc910096975ebc401f90c5072e66167cb03512e3"
     end
     on_intel do
-      url "https://github.com/runcrateai/runcrate-cli/releases/download/v0.13.0/runcrate-linux-amd64"
-      sha256 "92b59e4c09642d0b39b6ac0e70198fcffce94735b616f397ecfdda9734e0f17b"
+      url "https://github.com/runcrateai/runcrate-cli/releases/download/v0.14.0/runcrate-linux-amd64"
+      sha256 "353b2e5cb3bcf2dbe3b6ecc2c42b4715192254b0d15845a6303ca6cf6720173c"
     end
   end
 
